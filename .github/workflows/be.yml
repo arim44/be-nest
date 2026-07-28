@@ -53,7 +53,7 @@ jobs:
         id: deploy-to-webapp
         uses: azure/webapps-deploy@v3
         with:
-          app-name: 'be-nest'
+          app-name: 'be-nest-har'
           slot-name: 'Production'
           package: .
           publish-profile: ${{ secrets.BE_PUBLISH_PROFILE }}
